@@ -1,0 +1,11 @@
+{
+  "title": "PORCO",
+  "tagline": {
+    "en": "An old man, a pig and the rain.",
+    "pt": "Um velho, uma porca e a chuva."
+  },
+  "cover": "docs/screenshots/cover.jpg",
+  "genre": "adventure",
+  "tech": ["JavaScript", "Three.js", "Web Audio"],
+  "order": 11
+}
